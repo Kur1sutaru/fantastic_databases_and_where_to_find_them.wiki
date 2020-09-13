@@ -1,5 +1,7 @@
 ### Welcome to the Fantastic databases and where to find them wiki!
 
+For an example of usage, please visit https://kur1sutaru.github.io/fantastic_databases_and_where_to_find_them/
+
 In this study, we report an overview of human databases with web applications, in twelve
 major topics: 
 
